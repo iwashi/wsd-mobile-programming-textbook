@@ -156,4 +156,4 @@ const Column(
 ```
 
 `Invalid constant value` というエラーが出たら、外側の `const` を外し、変わらない部分にだけ `const` を付けます。
-第41章で `body` の `const` を外すのも、`onPressed` に無名関数を渡すからです。
+第42章で `body` の `const` を外すのも、`onPressed` に無名関数を渡すからです。

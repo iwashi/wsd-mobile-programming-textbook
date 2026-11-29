@@ -60,7 +60,7 @@ class ScreenInfoPage extends StatelessWidget {
 }
 ```
 
-第41章と同じように、画面を `MaterialApp` とは別のクラスに分けています。
+第42章と同じように、画面を `MaterialApp` とは別のクラスに分けています。
 `MediaQuery` の情報は `runApp` の時点で用意されるので、`MaterialApp` を作っている `MyApp` の `context` からでも読めます。
 それでも画面を分けておくと、`Navigator` のように `MaterialApp` の下でしか使えない機能も、同じ `context` で使えます。
 

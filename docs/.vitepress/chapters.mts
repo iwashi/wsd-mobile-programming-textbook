@@ -76,7 +76,8 @@ export const parts: Part[] = [
     chapters: [
       { slug: 'flutter-state', title: 'StatefulWidgetとsetState' },
       { slug: 'flutter-input', title: 'タップを受け取るWidget' },
-      { slug: 'advanced-functions', title: '発展：関数を値として扱う' },
+      { slug: 'dart-function-values', title: '関数を値として扱う' },
+      { slug: 'advanced-list-operations', title: '発展：リストの加工と集計' },
       { slug: 'advanced-collections', title: '発展：Setとコレクションの便利な書き方' },
       { slug: 'flutter-reading', title: 'サンプルアプリのコードを読む' },
     ],
