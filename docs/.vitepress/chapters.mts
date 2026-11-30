@@ -54,7 +54,8 @@ export const parts: Part[] = [
       { slug: 'dart-constructor', title: 'コンストラクタ' },
       { slug: 'dart-getter-setter', title: 'getterとsetter' },
       { slug: 'dart-exception', title: 'エラー処理' },
-      { slug: 'advanced-null-safety', title: '発展：null安全を使いこなす' },
+      { slug: 'dart-null-safety', title: 'null安全を使いこなす' },
+      { slug: 'dart-function-values', title: '関数を値として扱う' },
     ],
   },
   {
@@ -76,7 +77,6 @@ export const parts: Part[] = [
     chapters: [
       { slug: 'flutter-state', title: 'StatefulWidgetとsetState' },
       { slug: 'flutter-input', title: 'タップを受け取るWidget' },
-      { slug: 'dart-function-values', title: '関数を値として扱う' },
       { slug: 'advanced-list-operations', title: '発展：リストの加工と集計' },
       { slug: 'advanced-collections', title: '発展：Setとコレクションの便利な書き方' },
       { slug: 'flutter-reading', title: 'サンプルアプリのコードを読む' },

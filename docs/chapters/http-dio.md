@@ -156,5 +156,5 @@ class _MyAppState extends State<MyApp> {
 
 この例では郵便番号をコードに直接書いています。
 第43章の `TextField` と組み合わせて入力された値をURLに埋め込めば、任意の郵便番号を検索できるアプリになります。
-第25章の `try-catch` で通信の失敗に備えたり、第34章の `CircularProgressIndicator` で通信中であることを示したりするのもよいでしょう。
+第25章の `try-catch` で通信の失敗に備えたり、第35章の `CircularProgressIndicator` で通信中であることを示したりするのもよいでしょう。
 Androidでのリリースビルドに必要な権限とHTTP通信の制限は第53章で、APIキーの扱いは第54章で説明します。

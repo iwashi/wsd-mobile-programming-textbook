@@ -78,7 +78,7 @@ class ScreenInfoPage extends StatelessWidget {
 この書き方では、キーボードの開閉のように大きさと関係のない変化でも `build` が再度実行されます。
 `sizeOf` のように必要な値だけを読むと、その値が変わったときにだけ再度実行されます。
 
-第31章の `SafeArea` も、`paddingOf` で読める値を使ってOSの領域を避けています。
+第32章の `SafeArea` も、`paddingOf` で読める値を使ってOSの領域を避けています。
 余白を避けるだけなら、自分で値を読まずに `SafeArea` を使います。
 
 ## 固定の大きさが引き起こすはみ出し

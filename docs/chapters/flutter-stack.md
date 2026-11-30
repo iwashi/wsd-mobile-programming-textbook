@@ -102,7 +102,7 @@ hoge2
 ```
 
 実は、これまで使ってきた `List<int>` や `Map<String, int>` もジェネリクスです。
-第36章で学ぶ `State<MyApp>` も同じ書き方です。
+第37章で学ぶ `State<MyApp>` も同じ書き方です。
 
 ## StackでWidgetを重ねる
 
