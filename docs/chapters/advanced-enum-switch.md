@@ -115,7 +115,7 @@ void main() {
 B
 ```
 
-式なので、第33章で学ぶFlutterの `Container` のように、引数の中にも直接書けます。
+式なので、第34章で学ぶFlutterの `Container` のように、引数の中にも直接書けます。
 
 ```dart
 Container(

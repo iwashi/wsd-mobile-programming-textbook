@@ -53,6 +53,7 @@ export const parts: Part[] = [
       { slug: 'dart-method', title: 'メソッド' },
       { slug: 'dart-constructor', title: 'コンストラクタ' },
       { slug: 'dart-getter-setter', title: 'getterとsetter' },
+      { slug: 'dart-inheritance', title: 'クラスの継承' },
       { slug: 'dart-exception', title: 'エラー処理' },
       { slug: 'dart-null-safety', title: 'null安全を使いこなす' },
       { slug: 'dart-function-values', title: '関数を値として扱う' },
