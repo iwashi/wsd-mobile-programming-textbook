@@ -38,7 +38,7 @@ void main() {
 Widgetを入れ子にしてできるこの構造をWidgetツリーと呼びます。
 
 たとえば、アイコンと文字の組を3つ横に並べたバーは、次のようなツリーで表せます。
-`Row` は横に、`Column` は縦に並べるWidgetで、第35章で学びます。
+`Row` は横に、`Column` は縦に並べるWidgetで、第36章で学びます。
 
 ```text
 Container
@@ -60,7 +60,7 @@ Container
 - `StatefulWidget`：内部に状態を持ち、状態が変わると表示を更新できるWidget
 
 まず `StatelessWidget` から始めます。
-`StatefulWidget` は第38章で扱います。
+`StatefulWidget` は第39章で扱います。
 
 ## プロジェクトを作る
 

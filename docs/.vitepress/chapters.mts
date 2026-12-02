@@ -57,6 +57,7 @@ export const parts: Part[] = [
       { slug: 'dart-exception', title: 'エラー処理' },
       { slug: 'dart-null-safety', title: 'null安全を使いこなす' },
       { slug: 'dart-function-values', title: '関数を値として扱う' },
+      { slug: 'dart-object', title: 'Dartの値は全てがオブジェクト' },
     ],
   },
   {
