@@ -71,6 +71,7 @@ export const parts: Part[] = [
       { slug: 'flutter-container', title: 'Container' },
       { slug: 'flutter-layout', title: 'ColumnとRowで並べる' },
       { slug: 'flutter-stack', title: 'Stackとジェネリクス' },
+      { slug: 'flutter-list', title: 'リストとグリッドを表示する' },
       { slug: 'flutter-style', title: 'テーマと文字の装飾' },
     ],
   },
@@ -90,6 +91,7 @@ export const parts: Part[] = [
       { slug: 'flutter-navigator', title: '画面を移動する' },
       { slug: 'flutter-textfield', title: '入力を受け取り次の画面へ渡す' },
       { slug: 'flutter-package', title: '外部パッケージを使う' },
+      { slug: 'advanced-import', title: '発展：ファイル分割とimport・export' },
     ],
   },
   {
@@ -100,6 +102,7 @@ export const parts: Part[] = [
       { slug: 'navigator-result', title: 'popで値を返す' },
       { slug: 'http-dio', title: 'Web APIからデータを取得する' },
       { slug: 'persistence', title: '状態を永続化する' },
+      { slug: 'advanced-json', title: '発展：JSONとモデルクラスの変換' },
     ],
   },
   {

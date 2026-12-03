@@ -116,6 +116,6 @@ void main() {
 - `StatelessWidget` を継承し、`build` をオーバーライドして見た目を返します。
 - `MaterialApp` がアプリの土台、`Scaffold` が画面の骨組みです。
 - 子が1つなら `child`、複数なら `children` で渡します。
-- 縦横の配置は `Column` と `Row`、重ねる配置は `Stack` で指定します。
+- 縦横の配置は `Column` と `Row`、重ねる配置は `Stack`、スクロールする一覧や格子状の配置は `ListView` と `GridView` で指定します。
 - 余白は `EdgeInsets` で、全体の配色は `ThemeData` で指定します。
 :::

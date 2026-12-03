@@ -1,7 +1,7 @@
 ::: tip 第4部の到達目標
 - Flutterのプロジェクトを作り、シミュレータで実行できる
 - `StatelessWidget` の構造を、継承の知識を使って読める
-- `Column`、`Row`、`Stack`、`Container` で画面を組み立てられる
+- `Column`、`Row`、`Stack`、`Container`、`ListView`、`GridView` で画面を組み立てられる
 - 画像、テーマ、文字の装飾を指定できる
 :::
 
@@ -60,7 +60,7 @@ Container
 - `StatefulWidget`：内部に状態を持ち、状態が変わると表示を更新できるWidget
 
 まず `StatelessWidget` から始めます。
-`StatefulWidget` は第39章で扱います。
+`StatefulWidget` は第40章で扱います。
 
 ## プロジェクトを作る
 
